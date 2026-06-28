@@ -75,13 +75,12 @@ def calcular_costo_retraso(equipo_size, burn_rate_mensual, meses_retraso, valor_
     total_loss = (costo_operativo + lucro_cesante) * factor_fatiga
     return total_loss
 
-### Ejemplo:
-Equipo de 5 devs ($50k/mes), retraso de 6 meses, feature que daría $20k/mes
-
-**Costo Operativo:** $300k
-**Lucro Cesante:** $120k
-**Factor Fatiga:** 1.2
-**TOTAL PÉRDIDA:** ($420k) * 1.2 = $504k
+# Ejemplo:
+# Equipo de 5 devs ($50k/mes), retraso de 6 meses, feature que daría $20k/mes
+# Costo Operativo: $300k
+# Lucro Cesante: $120k
+# Factor Fatiga: 1.2
+# TOTAL PÉRDIDA: ($420k) * 1.2 = $504k
 ```
 
 Este cálculo es lo que debes presentar al "Soberano" (Negocio) cuando piden cambios que retrasan el proyecto.
@@ -124,98 +123,14 @@ Intentar desplegar el "Módulo Completo" (3 meses de trabajo) de golpe.
 
 ## 📊 GRÁFICO: LA CURVA J DEL RETRASO
 
-`mermaid
+```mermaid
 xychart-beta
-    title "Costo de No Desplegar (Deuda de Inventario)"
-    x-axis [Día 1, Día 7, Día 14, Día 30]
-    y-axis "Dinero Perdido" 0 --> 100
+    title "Cost of Delay"
+    x-axis [Day 1, Day 7, Day 14, Day 30]
+    y-axis "Money Lost" 0 --> 100
     line [10, 20, 50, 95]
-`
-"@
-if (-not (# ECONOMÍA DEL CYCLE TIME: EL COSTO DE LA GUERRA PROLONGADA
-
-**Tiempo estimado**: 40 minutos
-**Nivel**: Intermedio
-**Prerrequisitos**: Conceptos básicos de Lean/Agile
-
-## ¿Por qué importa este concepto?
-
-En desarrollo de software, el enemigo más peligroso no es un hacker, sino el **tiempo**. Sun Tzu escribió hace 2500 años: _"No hay ejemplo de una nación que se beneficie de una guerra prolongada"_.
-
-En ingeniería, esto es una ley física: **Ningún proyecto mejora cuanto más tiempo pasa en "WIP" (Work In Progress)**. El código no entregado se pudre (merge conflicts, cambios de requisitos, fatiga del equipo/Stakeholders).
-
-Este subtema traduce la logística de guerra a la métrica técnica más importante: **Cycle Time**.
-
-## Conexión con conocimientos previos
-
-En el Tema 1.1 evaluamos si debíamos pelear (Viabilidad). Ahora que hemos decidido pelear (iniciar el proyecto), el objetivo es terminar lo antes posible. No por prisa ("Rush"), sino por supervivencia económica y moral.
-
----
-
-## Comprensión intuitiva
-
-### La Ley de la Guerra Prolongada
-
-Imagina que tu equipo es un ejército asediando una ciudad (el problema técnico). Cada día que pasa sin conquistar la ciudad:
-
-1. **Se consumen recursos**: Salarios, nube, licencias (Burn-rate).
-2. **Las armas se desafilan**: La motivación del equipo decae, la atención se fragmenta.
-3. **El enemigo se fortalece**: La competencia avanza, o el problema técnico muta (nuevos requisitos).
-
-**Conclusión Estratégica**: La velocidad no es una "feature"; es la base de la viabilidad económica. Un proyecto imperfecto entregado hoy vale más que uno perfecto entregado el próximo año.
-
-### Deuda Cognitiva (Fatiga)
-
-Mantener un contexto mental complejo ("tengo 5 ramas abiertas y 3 features a medias") consume RAM mental. Sun Tzu advierte sobre la fatiga de las tropas. En software, el Context Switching es la fatiga de marcha.
-
----
-
-## Definición formal
-
-### Cycle Time vs. Lead Time
-
-- **Lead Time**: Desde que el cliente pide algo hasta que lo recibe. (Visión del Negocio).
-- **Cycle Time**: Desde que el ingeniero empieza a codificar hasta que está en producción. (Visión de Ingeniería).
-
-Nuestro objetivo estratégico es minimizar el **Cycle Time** para maximizar el aprendizaje.
-
-$$ \text{Cost of Delay} = \frac{\text{Value}}{\text{Time}} $$
-
-Si tardas 6 meses en lanzar una feature que genera $10k/mes, has perdido $60k de oportunidad, más el costo de desarrollo.
-
----
-
-## Implementación práctica: Cálculo de Costo
-
-### Calculadora de "War Cost"
-
-No necesitas código complejo para esto, es aritmética de supervivencia.
-
-```python
-def calcular_costo_retraso(equipo_size, burn_rate_mensual, meses_retraso, valor_mensual_esperado):
-    """
-    Calcula cuánto cuesta realmente extender un proyecto.
-    """
-    # 1. Costo directo (Salarios + Infra)
-    costo_operativo = burn_rate_mensual * meses_retraso
-
-    # 2. Costo de Oportunidad (Lo que no ganamos por no estar en prod)
-    lucro_cesante = valor_mensual_esperado * meses_retraso
-
-    # 3. Costo Moral (Difícil de cuantificar, usamos multiplicador heurístico)
-    # Después de 3 meses de retraso, la productividad baja un 20%
-    factor_fatiga = 1.2 if meses_retraso > 3 else 1.0
-
-    total_loss = (costo_operativo + lucro_cesante) * factor_fatiga
-    return total_loss
-
-# Ejemplo:
-# Equipo de 5 devs ($50k/mes), retraso de 6 meses, feature que daría $20k/mes
-# Costo Operativo: $300k
-# Lucro Cesante: $120k
-# Factor Fatiga: 1.2
-# TOTAL PÉRDIDA: ($420k) * 1.2 = $504k
 ```
+<<<<<<< HEAD
 
 Este cálculo es lo que debes presentar al "Soberano" (Negocio) cuando piden cambios que retrasan el proyecto.
 
@@ -2945,3 +2860,5 @@ _Fig 1.1. El ciclo de influencia de los 5 factores._ = @"
 
 > **Laboratorio**: Tienes acceso a la consola de Chaos Monkey. Destruye servidores y observa si el sistema se recupera.
 > [🏠 ABRIR CONSOLA DE CAOS](../../simulaciones/simulacion_m3_chaos.html)
+=======
+>>>>>>> 348eabe (chore: sync local changes)

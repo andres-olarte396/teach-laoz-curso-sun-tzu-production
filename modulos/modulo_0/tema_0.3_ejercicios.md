@@ -3,6 +3,7 @@
 ## EJERCICIO 1. DIAGNÓSTICO DE APRENDIZAJE
 
 Identifica tu estilo actual:
+
 A) **Acumulador**: Veo 10 horas de video seguidas sin pausar.
 B) **Copiador**: Copio el código del instructor y funciona, pero no sé por qué.
 C) **Hacker**: Rompo el código del instructor para ver cómo falla.
