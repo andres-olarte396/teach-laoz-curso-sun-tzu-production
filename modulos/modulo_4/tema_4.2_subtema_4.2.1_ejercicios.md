@@ -1,6 +1,6 @@
 # EJERCICIOS: 4.2.1 - EL MAPA POLÍTICO
 
-## EJERCICIO 1: IDENTIFICAR ALIADOS
+## EJERCICIO 1. IDENTIFICAR ALIADOS
 
 Estás proponiendo migrar a Cloud. El costo inicial es alto, pero ahorra mantenimiento a largo plazo.
 ¿Quiénes son tus aliados y detractores naturales?

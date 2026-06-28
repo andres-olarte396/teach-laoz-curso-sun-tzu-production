@@ -7,7 +7,7 @@
 
 ## CALENDARIO SEMANAL
 
-### SEMANA 1: FUNDAMENTOS Y PLANIFICACIÓN (Módulos 0 y 1)
+### SEMANA 1. FUNDAMENTOS Y PLANIFICACIÓN (Módulos 0 y 1)
 
 - **Lunes**: Mod 0 - Instalando el Framework.
 - **Miércoles**: Mod 1 - Análisis de 5 Factores y Viabilidad.

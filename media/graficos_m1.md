@@ -1,6 +1,6 @@
 # GRÁFICOS START
 
-## Tema 1.1: Los 5 Factores (Pentágono)
+## Tema 1.1. Los 5 Factores (Pentágono)
 
 ```mermaid
 graph TD

@@ -1,6 +1,6 @@
 # EJERCICIOS: 0.3 - METODOLOGÍA
 
-## EJERCICIO 1: DIAGNÓSTICO DE APRENDIZAJE
+## EJERCICIO 1. DIAGNÓSTICO DE APRENDIZAJE
 
 Identifica tu estilo actual:
 A) **Acumulador**: Veo 10 horas de video seguidas sin pausar.

@@ -15,7 +15,7 @@ Aprenderemos a diseñar para la desechabilidad y la concentración de fuerzas.
 
 ## 🗺️ RUTA DE APRENDIZAJE
 
-### 🐮 TEMA 2.1: DISEÑO ANTI-FRÁGIL
+### 🐮 TEMA 2.1. DISEÑO ANTI-FRÁGIL
 
 - 📘 **Teoría**: [Infraestructura Inmutable (Cattle/Pets)](tema_2.1_subtema_2.1.1_contenido.md)
 - 🎮 **Ejercicios**: [Auditoría de Inmutabilidad](tema_2.1_subtema_2.1.1_ejercicios.md)

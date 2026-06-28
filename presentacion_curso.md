@@ -23,7 +23,7 @@ En este módulo no escribiremos código de producción, pero prepararemos el **D
 
 ### 🗺️ RUTA DE APRENDIZAJE DETALLADA
 
-#### 🧠 TEMA 0.1: PRECONCEPTOS Y MENTALIDAD
+#### 🧠 TEMA 0.1. PRECONCEPTOS Y MENTALIDAD
 
 _Entendiendo por qué Sun Tzu sigue vigente 2,500 años después._
 
@@ -69,7 +69,7 @@ Para pasar al Módulo 1, debes poder decir "SÍ" a esto:
 
 ---
 
-## [⚔️ MÓDULO 1: LA ESTRATEGIA (EL TAO COMPILADO)](./modulos/modulo_1/presentacion_modulo.md)
+## [⚔️ MÓDULO 1. LA ESTRATEGIA (EL TAO COMPILADO)](./modulos/modulo_1/presentacion_modulo.md)
 
 ### 📋 FICHA TÉCNICA MÓDULO 1
 
@@ -87,7 +87,7 @@ Aquí aprenderás los "5 Factores" que determinan la victoria mucho antes de la 
 
 ### 🗺️ RUTA DE APRENDIZAJE
 
-#### 🏔️ TEMA 1.1: LOS 5 FACTORES
+#### 🏔️ TEMA 1.1. LOS 5 FACTORES
 
 - 📘 **Teoría**: [Tao, Clima, Terreno, Liderazgo, Método](modulos/modulo_1/tema_1.1_subtema_1.1.1_contenido.md)
   - _Aprenderás_: A evaluar si un proyecto "nació muerto" antes de empezarlo.
@@ -136,7 +136,7 @@ Aprenderemos a diseñar para la desechabilidad y la concentración de fuerzas.
 
 ### 🗺️ RUTA DE APRENDIZAJE MÓDULO 2
 
-#### 🐮 TEMA 2.1: DISEÑO ANTI-FRÁGIL
+#### 🐮 TEMA 2.1. DISEÑO ANTI-FRÁGIL
 
 - 📘 **Teoría**: [Infraestructura Inmutable (Cattle/Pets)](modulos/modulo_2/tema_2.1_subtema_2.1.1_contenido.md)
 - 🎮 **Ejercicios**: [Auditoría de Inmutabilidad](modulos/modulo_2/tema_2.1_subtema_2.1.1_ejercicios.md)
@@ -181,7 +181,7 @@ Aquí aprenderás a ver en la oscuridad (Observabilidad) y a reaccionar cuando t
 
 ### 🗺️ RUTA DE APRENDIZAJE MÓDULO 3
 
-#### 🚩 TEMA 3.1: GESTIÓN DEL MOMENTUM
+#### 🚩 TEMA 3.1. GESTIÓN DEL MOMENTUM
 
 - 📘 **Teoría**: [Feature Flags Tácticas y MVPs](modulos/modulo_3/tema_3.1_subtema_3.1.2_contenido.md)
 - 🎮 **Ejercicios**: [Diseño de Kill Switches](modulos/modulo_3/tema_3.1_subtema_3.1.2_ejercicios.md)
@@ -225,7 +225,7 @@ Aprenderás a negociar, a cuidar a tu equipo (Benevolencia) y a exigir estándar
 
 ### 🗺️ RUTA DE APRENDIZAJE MÓDULO 4
 
-#### 🧙 TEMA 4.1: LAS VIRTUDES DEL MANDO
+#### 🧙 TEMA 4.1. LAS VIRTUDES DEL MANDO
 
 - 📘 **Teoría**: [Sabiduría, Sinceridad, Benevolencia, Coraje](modulos/modulo_4/tema_4.1_subtema_4.1.1_contenido.md)
 - 🎮 **Simulación**: [Liderazgo RPG (Decisiones difíciles)](simulaciones/simulacion_m4_rpg.html)
@@ -268,7 +268,7 @@ Entrarás al "War Room" para salvar una empresa ficticia y escribirás tu propio
 
 ### 🗺️ RUTA DE MISIÓN MÓDULO 5
 
-#### 🚨 TEMA 5.1: EL WAR ROOM (SIMULACIÓN FINAL)
+#### 🚨 TEMA 5.1. EL WAR ROOM (SIMULACIÓN FINAL)
 
 - 📘 **Briefing**: [Escenario "Black Friday Eve"](modulos/modulo_5/tema_5.1_contenido.md)
 - 🎮 **MISIÓN**: [Ejecutar la Simulación WAR ROOM](simulaciones/simulacion_m5_warroom.html)

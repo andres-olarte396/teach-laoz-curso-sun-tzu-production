@@ -1,6 +1,6 @@
 # EJERCICIOS: 4.1.1 - LIDERAZGO PERSONAL (SABIDURÍA, SINCERIDAD, CORAJE)
 
-## EJERCICIO 1: LA SINCERIDAD DEL ESTIMADO
+## EJERCICIO 1. LA SINCERIDAD DEL ESTIMADO
 
 El PM te pregunta si podemos lanzar la feature de "Pagos QR" en 2 semanas.
 Tú sabes que hay un 50% de probabilidad de que sí, y un 50% de que explote todo.

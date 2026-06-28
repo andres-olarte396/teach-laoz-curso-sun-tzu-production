@@ -15,7 +15,7 @@ Aprenderás a negociar, a cuidar a tu equipo (Benevolencia) y a exigir estándar
 
 ## 🗺️ RUTA DE APRENDIZAJE
 
-### 🧘 TEMA 4.1: LAS VIRTUDES DEL MANDO
+### 🧘 TEMA 4.1. LAS VIRTUDES DEL MANDO
 
 - 📘 **Teoría**: [Sabiduría, Sinceridad, Benevolencia, Coraje](tema_4.1_subtema_4.1.1_contenido.md)
 - 🎮 **Simulación**: [Liderazgo RPG (Decisiones difíciles)](../../simulaciones/simulacion_m4_rpg.html)

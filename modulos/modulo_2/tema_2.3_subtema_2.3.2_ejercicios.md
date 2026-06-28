@@ -7,7 +7,7 @@
 
 ---
 
-## EJERCICIO 1: SIMULACIÓN DE WIP
+## EJERCICIO 1. SIMULACIÓN DE WIP
 
 ### ENUNCIADO
 
@@ -15,7 +15,7 @@ Un equipo de 3 personas tiene 3 tareas (A, B, C). Cada tarea toma 2 días-person
 
 **Escenario 1 (Dispersión)**: Cada persona toma una tarea.
 
-- Día 1: Todos avanzan 50%.
+- Día 1. Todos avanzan 50%.
 - Día 2: Todos terminan. (Pero asumiendo 0 bloqueos).
 - Realidad con bloqueos: Code review cruzado, contexto. Tarda 3 días.
 - **Entrega**: Las 3 tareas se entregan el Día 3.
@@ -36,7 +36,7 @@ Un equipo de 3 personas tiene 3 tareas (A, B, C). Cada tarea toma 2 días-person
 
 **Resultado**:
 
-- Día 1: Tarea A entregada. (Valor entregado al usuario ya).
+- Día 1. Tarea A entregada. (Valor entregado al usuario ya).
 - Día 2: Tarea B entregada.
 - Día 3: Tarea C entregada.
 
@@ -50,7 +50,7 @@ Un equipo de 3 personas tiene 3 tareas (A, B, C). Cada tarea toma 2 días-person
 
 El sitio está caído (Error 500).
 
-- Dev 1: Mira los logs de DB.
+- Dev 1. Mira los logs de DB.
 - Dev 2: Mira el código del último deploy.
 - Dev 3: Está en su casa haciendo una feature nueva.
 - Dev 4: Está en una reunión de planning.

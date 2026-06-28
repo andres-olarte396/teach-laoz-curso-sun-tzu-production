@@ -24,7 +24,7 @@ graph TD
     D -->|Implementa| G[Patrones de Diseño]
     E -->|Ejecuta| H[Scripts & Checklists]
 
-    F --> I[Mod 1: Planificación]
+    F --> I[Mod 1. Planificación]
     F --> J[Mod 2: Arquitectura]
     G --> K[Mod 3: Operaciones]
     H --> L[Mod 4: Crisis & Contexto]
@@ -50,7 +50,7 @@ graph TD
 **Duración**: 2 Horas
 **Objetivo**: Instalar el sistema operativo mental del "Ingeniero Estratégico" y nivelar el lenguaje con el Framework de Tres Vistas.
 
-#### TEMA 0.1: El Ingeniero como Estratega Natural
+#### TEMA 0.1. El Ingeniero como Estratega Natural
 
 **Objetivo**: Desmitificar la estrategia y conectarla con el pensamiento sistémico.
 
@@ -77,12 +77,12 @@ graph TD
 
 ---
 
-### MÓDULO 1: ANÁLISIS Y PLANIFICACIÓN ESTRATÉGICA
+### MÓDULO 1. ANÁLISIS Y PLANIFICACIÓN ESTRATÉGICA
 
 **Duración**: 5 Horas
 **Objetivo**: Evaluar viabilidad de proyectos y diseñar planes de ejecución infalibles (Capítulos 1-3).
 
-#### TEMA 1.1: El Modelo de 5-Factores (Viabilidad de Proyecto)
+#### TEMA 1.1. El Modelo de 5-Factores (Viabilidad de Proyecto)
 
 **Objetivo**: Adaptar el `道, 天, 地, 將, 法` al análisis de requisitos y health-check de proyectos.
 
@@ -122,7 +122,7 @@ graph TD
 **Duración**: 6 Horas
 **Objetivo**: Diseñar sistemas y equipos invencibles y eficientes (Capítulos 4-6).
 
-#### TEMA 2.1: Diseño Anti-frágil (Invencibilidad)
+#### TEMA 2.1. Diseño Anti-frágil (Invencibilidad)
 
 **Objetivo**: Asegurar la defensa antes de buscar la ofensiva (`軍形`).
 
@@ -162,7 +162,7 @@ graph TD
 **Duración**: 6 Horas
 **Objetivo**: Ejecución adaptativa y manejo de fricción en tiempo real (Capítulos 7-9).
 
-#### TEMA 3.1: Gestión del Momentum (Maniobra)
+#### TEMA 3.1. Gestión del Momentum (Maniobra)
 
 **Objetivo**: Convertir la planificación en movimiento fluido (`軍爭`).
 
@@ -202,7 +202,7 @@ graph TD
 **Duración**: 4 Horas
 **Objetivo**: Navegar entornos hostiles, políticos y crisis graves (Capítulos 10-13).
 
-#### TEMA 4.1: Los 6 Terrenos Organizacionales
+#### TEMA 4.1. Los 6 Terrenos Organizacionales
 
 **Objetivo**: Mapear topologías de equipo y organización (`地形`, `九地`).
 
@@ -242,7 +242,7 @@ graph TD
 **Duración**: 2 Horas
 **Objetivo**: Integración final y plan personal.
 
-#### TEMA 5.1: Integración de Patrones
+#### TEMA 5.1. Integración de Patrones
 
 **Objetivo**: Simulacro final de aplicación del framework completo.
 

@@ -28,7 +28,7 @@ Imagina un árbol de decisión.
 Llega un requerimiento difícil: "Quiero procesamiento en tiempo real".
 
 **[LOCUTOR]**:
-**Capa 1: Negocio**. ¿Podemos cambiar el requerimiento? ¿El usuario _realmente_ necesita tiempo real, o solo quiere ver los datos al final del día?
+**Capa 1. Negocio**. ¿Podemos cambiar el requerimiento? ¿El usuario _realmente_ necesita tiempo real, o solo quiere ver los datos al final del día?
 Si logras cambiar la expectativa aquí, has ganado con 0 líneas de código. Victoria suprema.
 
 **[LOCUTOR]**:

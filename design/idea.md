@@ -12,7 +12,7 @@
 
 Te propongo un enfoque en **tres capas**, que simula la arquitectura de un sistema:
 
-**Capa 1: El Mapa Conceptual Sistémico (Tu "Diagrama de Arquitectura")**
+**Capa 1. El Mapa Conceptual Sistémico (Tu "Diagrama de Arquitectura")**
 **Objetivo:** Visión de alto nivel. Usa un **mapa mental o un grafo de conceptos**.
 
 - **Nodo Central:** "Victoria = Proyecto Exitoso / Competencia Superada".
@@ -37,7 +37,7 @@ Reescribe las máximas clave como patrones reutilizables. Ejemplo:
 **Capa 3: La Checklist de Implementación (Tu "Script" de Ejecución)**
 Para llevar los patrones a la acción. Un checklist para cualquier proyecto o desafío competitivo:
 
-- **Fase 1: Análisis (`Conócete a ti mismo y a tu enemigo`)**
+- **Fase 1. Análisis (`Conócete a ti mismo y a tu enemigo`)**
   - [ ] ¿Cuáles son mis/ nuestros recursos (equipo, tiempo, presupuesto)?
   - [ ] ¿Cuál es el "terreno" (tecnologías, mercado, política de la empresa)?
   - [ ] ¿Quién es el "enemigo" (problema técnico, competidor, plazo imposible)? ¿Cuáles son sus fortalezas y debilidades?

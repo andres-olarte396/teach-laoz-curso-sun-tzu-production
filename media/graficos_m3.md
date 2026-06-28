@@ -1,6 +1,6 @@
 # GRÁFICOS M3
 
-## Tema 3.1: Maniobra (Mago de Oz)
+## Tema 3.1. Maniobra (Mago de Oz)
 
 ```mermaid
 sequenceDiagram

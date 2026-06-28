@@ -1,4 +1,4 @@
-# EVALUACIÓN 4.1: VIRTUDES DEL LIDERAZGO
+# EVALUACIÓN 4.1. VIRTUDES DEL LIDERAZGO
 
 1. **Dilema Ético**: El CEO pide acceso a datos privados de usuarios para "ver algo". ¿Qué virtud usas para decir NO?
    - A) Benevolencia.

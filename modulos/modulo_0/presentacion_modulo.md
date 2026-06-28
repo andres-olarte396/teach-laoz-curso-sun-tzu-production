@@ -17,7 +17,7 @@ En este módulo no escribiremos código de producción, pero prepararemos el **D
 
 ## 🗺️ RUTA DE APRENDIZAJE DETALLADA
 
-### 🧠 TEMA 0.1: PRECONCEPTOS Y MENTALIDAD
+### 🧠 TEMA 0.1. PRECONCEPTOS Y MENTALIDAD
 
 _Entendiendo por qué Sun Tzu sigue vigente 2,500 años después._
 
@@ -60,4 +60,4 @@ Para pasar al Módulo 1, debes poder decir "SÍ" a esto:
 - [ ] Entiendo que este curso va de **Estrategia**, no solo de Sintaxis.
 - [ ] He reservado tiempo en mi agenda para estudiar (Ritmo constante).
 
-➡️ **[IR AL MÓDULO 1: ESTRATEGIA Y PLANIFICACIÓN](../modulo_1/presentacion_modulo.md)**
+➡️ **[IR AL MÓDULO 1. ESTRATEGIA Y PLANIFICACIÓN](../modulo_1/presentacion_modulo.md)**

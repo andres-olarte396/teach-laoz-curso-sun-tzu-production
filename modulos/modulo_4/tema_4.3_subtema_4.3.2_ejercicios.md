@@ -1,6 +1,6 @@
 # EJERCICIOS: 4.3.2 - CONTRAINTELIGENCIA
 
-## EJERCICIO 1: INGENIERÍA INVERSA DE NEGOCIO
+## EJERCICIO 1. INGENIERÍA INVERSA DE NEGOCIO
 
 Tu competidor lanza una "AI Feature" gratis.
 Tu CEO entra en pánico: "¡Tenemos que hacerlo gratis también!".

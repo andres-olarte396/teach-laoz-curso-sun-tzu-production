@@ -144,7 +144,7 @@ def evaluar_clima(deadline, stack_tecnologico):
 
 ## Trampas y errores comunes
 
-### ❌ Error 1: Confundir "Urgencia" con "Tao"
+### ❌ Error 1. Confundir "Urgencia" con "Tao"
 
 El hecho de que un manager grite que algo es "para ayer" no significa que tenga Tao (propósito claro).
 
@@ -182,4 +182,4 @@ graph TD
     style Tao fill:#f9f,stroke:#333,stroke-width:4px
     style Terreno fill:#ccf,stroke:#333,stroke-width:2px
 `
-_Fig 1.1: El ciclo de influencia de los 5 factores._
+_Fig 1.1. El ciclo de influencia de los 5 factores._

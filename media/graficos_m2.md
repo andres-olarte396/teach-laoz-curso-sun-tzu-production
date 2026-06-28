@@ -1,6 +1,6 @@
 # GRÁFICOS M2
 
-## Tema 2.1: Mascotas vs Ganado
+## Tema 2.1. Mascotas vs Ganado
 
 ```mermaid
 graph LR

@@ -1,6 +1,6 @@
 # EJERCICIOS: 4.2.2 - EL ARTE DEL ACUERDO
 
-## EJERCICIO 1: EL PUENTE DORADO
+## EJERCICIO 1. EL PUENTE DORADO
 
 El CEO quiere lanzar la App el viernes. Es imposible.
 Si dices "No", te despide. Si dices "Sí", fracasas.

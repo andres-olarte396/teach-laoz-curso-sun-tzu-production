@@ -15,7 +15,7 @@ Aquí aprenderás a ver en la oscuridad (Observabilidad) y a reaccionar cuando t
 
 ## 🗺️ RUTA DE APRENDIZAJE
 
-### 🚩 TEMA 3.1: GESTIÓN DEL MOMENTUM
+### 🚩 TEMA 3.1. GESTIÓN DEL MOMENTUM
 
 - 📘 **Teoría**: [Feature Flags Tácticas y MVPs](tema_3.1_subtema_3.1.2_contenido.md)
 - 🎮 **Ejercicios**: [Diseño de Kill Switches](tema_3.1_subtema_3.1.2_ejercicios.md)

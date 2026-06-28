@@ -1,6 +1,6 @@
 # EJERCICIOS: 4.1.2 - GESTIÓN DE EQUIPOS (BENEVOLENCIA, DISCIPLINA)
 
-## EJERCICIO 1: EL JUNIOR ESTANCADO
+## EJERCICIO 1. EL JUNIOR ESTANCADO
 
 Tienes un Junior que lleva 3 días bloqueado en una tarea de 2 horas. No ha pedido ayuda por miedo.
 Diagnostica: ¿Falta Benevolencia (Seguridad) o Disciplina (Accountability)?

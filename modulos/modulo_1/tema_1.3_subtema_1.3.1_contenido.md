@@ -24,7 +24,7 @@ Ya sabemos evaluar si un proyecto vale la pena (Tema 1.1). Ahora, ante un requis
 
 Imagina un problema: "El sistema es lento".
 
-1. **Capa 1: Negocio/Producto (La Diplomacia)**.
+1. **Capa 1. Negocio/Producto (La Diplomacia)**.
     - ¿Realmente necesitamos que sea rápido en tiempo real? ¿Podemos cambiar el requisito a "procesamiento batch nocturno"?
     - _Solución_: Cambiar la expectativa. Costo de implementación: Cero líneas de código.
 2. **Capa 2: Arquitectura/Diseño (La Estrategia)**.
@@ -44,7 +44,7 @@ Imagina un problema: "El sistema es lento".
 
 ```python
 def resolver_problema(requisito):
-    # CAPA 1: NEGOCIACIÓN (Win without fighting)
+    # CAPA 1. NEGOCIACIÓN (Win without fighting)
     if negociar_alcance(requisito):
         return "Resuelto: Requisito eliminado o simplificado. 0 LOC."
 

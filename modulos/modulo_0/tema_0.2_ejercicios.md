@@ -1,6 +1,6 @@
 # EJERCICIOS: 0.2 - CONFIGURACIÓN DEL DOJO
 
-## EJERCICIO 1: EL RITUAL DE INICIACIÓN (DOCKER)
+## EJERCICIO 1. EL RITUAL DE INICIACIÓN (DOCKER)
 
 Tu primera misión no es estratégica, es logística.
 

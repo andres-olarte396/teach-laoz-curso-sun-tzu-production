@@ -7,7 +7,7 @@
 
 ---
 
-## EJERCICIO 1: DISEÑO "MAGO DE OZ"
+## EJERCICIO 1. DISEÑO "MAGO DE OZ"
 
 ### ENUNCIADO
 

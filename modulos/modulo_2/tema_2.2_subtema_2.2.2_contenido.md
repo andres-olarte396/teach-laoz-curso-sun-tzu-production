@@ -66,7 +66,7 @@ $$ \text{Momentum} \approx \frac{\text{Features Entregadas}}{\text{WIP} \times \
 
 En lugar de hacer una PR gigante de 1000 líneas ("Feature Completa"), haces 5 PRs de 200 líneas que dependen una de otra.
 
-- PR 1: Modelo de datos. (Merge rápido).
+- PR 1. Modelo de datos. (Merge rápido).
 - PR 2: API interna. (Merge rápido).
 - PR 3: UI básica.
 - ...

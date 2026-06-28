@@ -16,9 +16,9 @@
 
 ---
 
-## **MÓDULO 1: FUNDAMENTOS ESTRATÉGICOS (Capítulos 1-3)**
+## **MÓDULO 1. FUNDAMENTOS ESTRATÉGICOS (Capítulos 1-3)**
 
-### **Capítulo 1: Sobre la Evaluación (Cálculos Iniciales)**
+### **Capítulo 1. Sobre la Evaluación (Cálculos Iniciales)**
 
 _"La guerra es un asunto de vital importancia para el Estado..."_
 
@@ -220,7 +220,7 @@ _"Los terrenos pueden ser de acceso, de enlace, neutral, de comunicación, de in
 
 ---
 
-### **Capítulo 11: Las Nueve Situaciones (Configuraciones Estratégicas)**
+### **Capítulo 11. Las Nueve Situaciones (Configuraciones Estratégicas)**
 
 _"Hay situaciones en las que no debe combatir, otras en las que debe retirarse..."_
 
@@ -305,7 +305,7 @@ _"Lo que permite... lograr hazañas extraordinarias, es la información previa."
 
 ### **El Checklist Maestro (Para Cualquier Proyecto/Desafío):**
 
-**FASE 1: INICIO**
+**FASE 1. INICIO**
 
 - [ ] Análisis 5 Factores completado y documentado
 - [ ] "Terreno organizacional" y "situación estratégica" clasificados

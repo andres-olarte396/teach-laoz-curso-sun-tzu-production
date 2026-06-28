@@ -15,7 +15,7 @@ Entrarás al "War Room" para salvar una empresa ficticia y escribirás tu propio
 
 ## 🗺️ RUTA DE MISIÓN
 
-### 🚨 TEMA 5.1: EL WAR ROOM (SIMULACIÓN FINAL)
+### 🚨 TEMA 5.1. EL WAR ROOM (SIMULACIÓN FINAL)
 
 - 📘 **Briefing**: [Escenario "Black Friday Eve"](tema_5.1_contenido.md)
 - 🎮 **MISIÓN**: [Ejecutar la Simulación WAR ROOM](../../simulaciones/simulacion_m5_warroom.html)

@@ -1,4 +1,4 @@
-# ⚔️ MÓDULO 1: LA ESTRATEGIA (EL TAO COMPILADO)
+# ⚔️ MÓDULO 1. LA ESTRATEGIA (EL TAO COMPILADO)
 
 ## 📋 FICHA TÉCNICA
 
@@ -16,7 +16,7 @@ Aquí aprenderás los "5 Factores" que determinan la victoria mucho antes de la 
 
 ## 🗺️ RUTA DE APRENDIZAJE
 
-### 🏔️ TEMA 1.1: LOS 5 FACTORES
+### 🏔️ TEMA 1.1. LOS 5 FACTORES
 
 - 📘 **Teoría**: [Tao, Clima, Terreno, Liderazgo, Método](tema_1.1_subtema_1.1.1_contenido.md)
   - _Aprenderás_: A evaluar si un proyecto "nació muerto" antes de empezarlo.

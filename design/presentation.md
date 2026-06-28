@@ -99,7 +99,7 @@ Hemos creado una metodología única que traduce cada capítulo de _El Arte de l
 - Instalando el Framework de Tres Vistas
 - Metáforas de sistemas para conceptos estratégicos
 
-#### **MÓDULO 1: ANÁLISIS Y PLANIFICACIÓN ESTRATÉGICA** _(Cap. 1-3)_
+#### **MÓDULO 1. ANÁLISIS Y PLANIFICACIÓN ESTRATÉGICA** _(Cap. 1-3)_
 
 - El Modelo de 5-Factores para viabilidad de proyectos
 - Economía del Cycle Time y automatización como logística

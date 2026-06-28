@@ -1,6 +1,6 @@
 # GRÁFICOS M4
 
-## Tema 4.1: Las 5 Virtudes
+## Tema 4.1. Las 5 Virtudes
 
 ```mermaid
 mindmap

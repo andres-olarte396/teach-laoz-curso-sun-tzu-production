@@ -381,9 +381,9 @@ graph TD
     style Tao fill:#f9f,stroke:#333,stroke-width:4px
     style Terreno fill:#ccf,stroke:#333,stroke-width:2px
 `
-_Fig 1.1: El ciclo de influencia de los 5 factores._) -Encoding UTF8 }
+_Fig 1.1. El ciclo de influencia de los 5 factores._) -Encoding UTF8 }
 
-# 1.3.1: Layers
+# 1.3.1. Layers
 
 e:\MyRepos\education\teach-laoz-courses-generator\cursos\teach-laoz-curso-sun-tzu-production\modulos\modulo_1\tema_1.2_subtema_1.2.1_contenido.md = "e:\MyRepos\education\teach-laoz-courses-generator\cursos\teach-laoz-curso-sun-tzu-production\modulos\modulo_1\tema_1.3_subtema_1.3.1_contenido.md"
 
@@ -518,7 +518,7 @@ graph TD
     style Tao fill:#f9f,stroke:#333,stroke-width:4px
     style Terreno fill:#ccf,stroke:#333,stroke-width:2px
 `
-_Fig 1.1: El ciclo de influencia de los 5 factores._ = @"
+_Fig 1.1. El ciclo de influencia de los 5 factores._ = @"
 
 ## 📊 ARQUITECTURA: DEFENSA EN CAPAS
 
@@ -781,11 +781,11 @@ graph TD
     style Tao fill:#f9f,stroke:#333,stroke-width:4px
     style Terreno fill:#ccf,stroke:#333,stroke-width:2px
 `
-_Fig 1.1: El ciclo de influencia de los 5 factores._) -Encoding UTF8 }
+_Fig 1.1. El ciclo de influencia de los 5 factores._) -Encoding UTF8 }
 
 # --- MODULO 2 ---
 
-# 2.1.1: Pets vs Cattle
+# 2.1.1. Pets vs Cattle
 
 e:\MyRepos\education\teach-laoz-courses-generator\cursos\teach-laoz-curso-sun-tzu-production\modulos\modulo_1\tema_1.2_subtema_1.2.1_contenido.md = "e:\MyRepos\education\teach-laoz-courses-generator\cursos\teach-laoz-curso-sun-tzu-production\modulos\modulo_2\tema_2.1_subtema_2.1.1_contenido.md"
 
@@ -920,7 +920,7 @@ graph TD
     style Tao fill:#f9f,stroke:#333,stroke-width:4px
     style Terreno fill:#ccf,stroke:#333,stroke-width:2px
 `
-_Fig 1.1: El ciclo de influencia de los 5 factores._ = @"
+_Fig 1.1. El ciclo de influencia de los 5 factores._ = @"
 
 ## 📊 VISUALIZACIÓN: MASCOTAS VS GANADO
 
@@ -1186,9 +1186,9 @@ graph TD
     style Tao fill:#f9f,stroke:#333,stroke-width:4px
     style Terreno fill:#ccf,stroke:#333,stroke-width:2px
 `
-_Fig 1.1: El ciclo de influencia de los 5 factores._) -Encoding UTF8 }
+_Fig 1.1. El ciclo de influencia de los 5 factores._) -Encoding UTF8 }
 
-# 2.2.1: Zheng/Qi + Sim Tokens
+# 2.2.1. Zheng/Qi + Sim Tokens
 
 e:\MyRepos\education\teach-laoz-courses-generator\cursos\teach-laoz-curso-sun-tzu-production\modulos\modulo_1\tema_1.2_subtema_1.2.1_contenido.md = "e:\MyRepos\education\teach-laoz-courses-generator\cursos\teach-laoz-curso-sun-tzu-production\modulos\modulo_2\tema_2.2_subtema_2.2.1_contenido.md"
 
@@ -1323,7 +1323,7 @@ graph TD
     style Tao fill:#f9f,stroke:#333,stroke-width:4px
     style Terreno fill:#ccf,stroke:#333,stroke-width:2px
 `
-_Fig 1.1: El ciclo de influencia de los 5 factores._ = @"
+_Fig 1.1. El ciclo de influencia de los 5 factores._ = @"
 
 ## 🔬 SIMULACIÓN INTERACTIVA
 
@@ -1587,7 +1587,7 @@ graph TD
     style Tao fill:#f9f,stroke:#333,stroke-width:4px
     style Terreno fill:#ccf,stroke:#333,stroke-width:2px
 `
-_Fig 1.1: El ciclo de influencia de los 5 factores._) -Encoding UTF8 }
+_Fig 1.1. El ciclo de influencia de los 5 factores._) -Encoding UTF8 }
 
 # 2.3.2: Swarming
 
@@ -1724,7 +1724,7 @@ graph TD
     style Tao fill:#f9f,stroke:#333,stroke-width:4px
     style Terreno fill:#ccf,stroke:#333,stroke-width:2px
 `
-_Fig 1.1: El ciclo de influencia de los 5 factores._ = @"
+_Fig 1.1. El ciclo de influencia de los 5 factores._ = @"
 
 ## 📊 TÁCTICA: SWARMING VS DISPERSIÓN
 
@@ -1993,11 +1993,11 @@ graph TD
     style Tao fill:#f9f,stroke:#333,stroke-width:4px
     style Terreno fill:#ccf,stroke:#333,stroke-width:2px
 `
-_Fig 1.1: El ciclo de influencia de los 5 factores._) -Encoding UTF8 }
+_Fig 1.1. El ciclo de influencia de los 5 factores._) -Encoding UTF8 }
 
 # --- MODULO 3 ---
 
-# 3.1.1: Maniobra (Wizard of Oz)
+# 3.1.1. Maniobra (Wizard of Oz)
 
 e:\MyRepos\education\teach-laoz-courses-generator\cursos\teach-laoz-curso-sun-tzu-production\modulos\modulo_1\tema_1.2_subtema_1.2.1_contenido.md = "e:\MyRepos\education\teach-laoz-courses-generator\cursos\teach-laoz-curso-sun-tzu-production\modulos\modulo_3\tema_3.1_subtema_3.1.1_contenido.md"
 
@@ -2132,7 +2132,7 @@ graph TD
     style Tao fill:#f9f,stroke:#333,stroke-width:4px
     style Terreno fill:#ccf,stroke:#333,stroke-width:2px
 `
-_Fig 1.1: El ciclo de influencia de los 5 factores._ = @"
+_Fig 1.1. El ciclo de influencia de los 5 factores._ = @"
 
 ## 📊 SECUENCIA: MAGO DE OZ
 
@@ -2397,7 +2397,7 @@ graph TD
     style Tao fill:#f9f,stroke:#333,stroke-width:4px
     style Terreno fill:#ccf,stroke:#333,stroke-width:2px
 `
-_Fig 1.1: El ciclo de influencia de los 5 factores._) -Encoding UTF8 }
+_Fig 1.1. El ciclo de influencia de los 5 factores._) -Encoding UTF8 }
 
 # 3.2.2 Intelligence (Trace)
 
@@ -2534,7 +2534,7 @@ graph TD
     style Tao fill:#f9f,stroke:#333,stroke-width:4px
     style Terreno fill:#ccf,stroke:#333,stroke-width:2px
 `
-_Fig 1.1: El ciclo de influencia de los 5 factores._ = @"
+_Fig 1.1. El ciclo de influencia de los 5 factores._ = @"
 
 ## 📊 VISUALIZACIÓN: DISTRIBUTED TRACING
 
@@ -2802,7 +2802,7 @@ graph TD
     style Tao fill:#f9f,stroke:#333,stroke-width:4px
     style Terreno fill:#ccf,stroke:#333,stroke-width:2px
 `
-_Fig 1.1: El ciclo de influencia de los 5 factores._) -Encoding UTF8 }
+_Fig 1.1. El ciclo de influencia de los 5 factores._) -Encoding UTF8 }
 
 # 3.3.1 Chaos Sim
 
@@ -2939,7 +2939,7 @@ graph TD
     style Tao fill:#f9f,stroke:#333,stroke-width:4px
     style Terreno fill:#ccf,stroke:#333,stroke-width:2px
 `
-_Fig 1.1: El ciclo de influencia de los 5 factores._ = @"
+_Fig 1.1. El ciclo de influencia de los 5 factores._ = @"
 
 ## 🔬 SIMULACIÓN INTERACTIVA
 

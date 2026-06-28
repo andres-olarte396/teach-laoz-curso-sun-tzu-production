@@ -10,7 +10,7 @@ Voy a estructurar cada capítulo con un **framework de tres vistas**, como si do
 
 ---
 
-### **Capítulo 1: Sobre la Evaluación (Cálculos Iniciales / Planning)**
+### **Capítulo 1. Sobre la Evaluación (Cálculos Iniciales / Planning)**
 
 _"La guerra es un asunto de vital importancia para el Estado..."_
 
@@ -238,7 +238,7 @@ _"Aquel que llega primero al campo de batalla espera fresco al enemigo. Aquel qu
 
 ---
 
-### **Capítulo 11: Las Nueve Situaciones (Configuraciones Estratégicas)**
+### **Capítulo 11. Las Nueve Situaciones (Configuraciones Estratégicas)**
 
 \*"Hay situaciones en las que no debe combatir, otras en las que debe retirarse, otras en las que debe negociar..."\_
 

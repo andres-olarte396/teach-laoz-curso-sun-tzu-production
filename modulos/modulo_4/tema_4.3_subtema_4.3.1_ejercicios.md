@@ -1,6 +1,6 @@
 # EJERCICIOS: 4.3.1 - REDES DE INTELIGENCIA
 
-## EJERCICIO 1: ESPÍAS INTERNOS
+## EJERCICIO 1. ESPÍAS INTERNOS
 
 Eres CTO. Descubres por casualidad que Marketing contrató una agencia para hacer una "Microsite de Campaña" que se lanza mañana.
 Nadie te avisó. El sitio no tiene HTTPS y guarda datos de usuarios en un Excel público.
